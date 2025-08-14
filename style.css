@@ -1,0 +1,135 @@
+body{
+    background-image: url(shara\ desert.jpg);
+    background-size: cover;
+    padding-left: 80px;
+    padding-top: 20px;
+    padding-right: 80px;
+}
+#menuvar{
+    display: flex;
+    justify-content: space-between;
+}
+#logo{
+    width: 50px;
+    height: 50px;
+}
+#menu2{
+    display: flex;
+    justify-content: space-evenly;
+    width: 350px;
+}
+#menuimg{
+    height: 30px;
+}
+a{
+    color: white;
+    text-decoration: none;
+    align-content: center;
+    font-size: 15px;
+}
+#mainbody{
+    display: flex;
+}
+#box1{
+    width: 70%;
+    padding-top: 80px;
+}
+#box2{
+    width: 30%;
+}
+h1{
+    margin-bottom: 20px;
+    font-size: 620%; 
+    color: white;
+}
+#box1 p{
+    color: white;
+}
+button{
+    background-color: white;
+    border: 2px solid white;
+    border-radius: 15px;
+    height: 35px;
+    width: 150px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: bolder;
+    margin-top: 20px;
+}
+.imagebox{
+    display: flex;
+    justify-content: space-around;
+}
+.des{
+    width: 170px;
+    margin-top: 25px;
+    border-radius: 15px;
+    height: 210px;
+    padding-left: 5px;
+}
+#sahara{
+    background-image: url(pic-1.png);
+}
+#Bagawat{
+    background-image: url(pic-2.png);
+}
+#giza{
+    background-image: url(pic-3.png);
+}
+#Kalahari{
+    background-image: url(pic-4.png);
+}
+.des p{
+    color: white;
+    font-size: 14px;
+}
+.des h5{
+    color: white;
+}
+#sahara:hover {
+    margin-top: 20px;
+    transition-duration: 2s;
+}
+#Bagawat:hover {
+    margin-top: 20px;
+    transition-duration: 2s;
+}
+#giza:hover { 
+    margin-top: 20px;
+    transition-duration: 2s;
+}
+#Kalahari:hover {
+    margin-top: 20px;
+    transition-duration: 2s;
+}
+@media (min-width: 360px) and (max-width: 640px) {
+    #menuvar{
+        width: 500px;
+    }
+    #mainbody{
+        display: flex;
+        flex-direction: column;
+    }
+    #box1{
+        width: 500px;
+        padding-top: 0px;
+    }
+    h1{
+        margin-top: 40px;
+    }
+    #box2{
+        width: 500px;
+    }
+    .imagebox{
+        display: flex;
+        flex-direction: column;
+    }
+    .des{
+        width: 400px;
+        height: 160px;
+        margin-top: 15px;
+    }
+    .des h5{
+        font-size: medium;
+        font-weight: normal;
+    }
+}
